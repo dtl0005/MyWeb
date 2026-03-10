@@ -1,0 +1,270 @@
+body{
+    background-image: url(img/m.jpeg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+ 
+    .spotify-links-container{
+        margin: -547px 0 0 900px;       
+        text-align: center;
+    }
+        
+
+    .spotify-links-container ul{
+        margin: -50px;
+        list-style-type: none;
+        padding: 0;
+    }
+    
+    .spotify-links-container li{
+        margin: 10px 0;
+        
+    }
+
+    .spotify-links-container a{
+        text-decoration:  none;
+        color: #f2ff00;
+        font-weight: bold;
+        font-size: 18px;
+        transition: color 0.3s ease;
+    }
+
+    .spotify-links-container a:hover{
+        color:  #14833b;
+    }
+
+    .Segunda-Cancion img {
+
+        display: block;
+        margin-left: auto;
+        margin-right: 0px;
+        transform: translate(-150px, 257px);
+
+   }
+
+   .Segunda-Cancion li{
+      display: flex;
+      justify-content: flex-end;
+      margin-top: -70%;
+   }
+    
+    .Tercera-Cancion{
+             
+     transform: translate(277px, 320px);
+     
+    }
+
+ 
+    .ListadoDeNYC {
+        margin: 40px 0;
+        text-align: center;
+        margin-left: 37px;
+        
+    }  
+    
+    .lista-oculta {
+        margin-top: 85px;
+        display: none;
+        transition: all 0.3s ease;
+        position: relative;
+        right: -100px;
+        
+    }
+  
+    .boton-desplegable {
+    
+        padding: 10px 20px;
+        background-color: rgb(117, 0, 0);
+        color: goldenrod;
+        border: groove;
+        border-color: black;
+        cursor: pointer;
+        font-size: 16px;
+        border-radius: 30px;
+        margin-right: -250px;
+    
+    }
+
+    .boton-desplegable:hover {
+          background-color: rgb(117, 0, 0);
+          
+    }
+
+  
+
+    .lista-oculta img {
+        margin: 30px;
+        border-radius: 70px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .balon {
+        position: relative;
+        cursor: pointer;
+        transition: transform 1.5s ease;
+    }
+
+    .saltar{
+        animation: bote 0.8s ease;
+
+    }
+
+
+    @keyframes bote{
+        0%{ transform: translateY(0);}
+        50%{ transform: translateY(-1200px);}
+        100%{ transform: translateY(0);}
+    } 
+
+
+
+
+.SuspiciousMi{
+
+    transform: translate(0px, 0px) scale(1.1);
+    color: goldenrod;
+    transform: scale(1.0);
+    
+    transition: transform 0.3s ease;
+    
+     /* suave */
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease; 
+    
+    padding: 0%;
+    border-radius: 100px;
+    width: 200px;
+    
+}
+
+.Suspicious{
+    position: relative;
+    top: -30px;
+    
+}
+.SuspiciousDerecha{
+    margin-left: 520px;
+    position: relative;
+    top: -455px;
+}
+
+
+.CantHelp{
+    margin-left: 520px;
+    position: relative;
+    top: -460px;
+}
+
+
+.Suspicious:hover{
+   transform: scale(1.1);
+ 
+   transition: transform 0.3s ease; /* suave */
+   
+}
+.SuspiciousMi:hover{
+    transform: scale(1.1);
+    transform: transform 0.3 ease;
+    
+}
+
+
+.media-hover{
+    position: relative;
+    display: inline-block;
+    width: 700px;
+    
+}
+
+
+
+.media-hover .hover-video{
+    display: none;
+    width: 100%;
+    height: auto;
+}
+
+.media-hover:hover .hover-img{
+    display: none;
+}
+
+.media-hover:hover .hover-video{
+    display: block;
+}
+
+
+/*Vinilo*/
+.mp4-derecha{
+    position: relative;
+    top: -317px;
+    left: -700px;
+    
+}
+
+.FraseElvis{
+    position: relative;
+    width: 35%;
+    color: white;
+    left: 1100px;
+    top: -500px;
+}
+
+.SegundaFrase{
+    position: relative;
+    width: 17%;
+    color: rgb(0, 255, 255);
+    left: 1405px;
+    top: -560px;
+}
+
+.TerceraFrase{
+    position: relative;
+    color: rgb(0, 255, 255);
+    left: 1100px;
+    top: -575px;
+}
+.titulo{
+    
+    color: wheat;
+}
+
+.Noticia{
+
+    color: wheat;
+}
+
+.hat-trick{
+
+    color: wheat;
+}
+
+
+.Judy{
+    color: wheat;
+}
+
+
+
+.SeCumplen{
+
+    color: wheat;
+
+}
+
+
+.NYC{
+    color: wheat;
+    
+}
+
+.textNYC{
+    color: wheat;
+    
+}
+    
+
+
+ 

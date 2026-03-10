@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MYWORLD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<!-- Estilo para el BOTÓN -->
+
+
+<body> 
+    
+
+    <H1 class="titulo">NEWS</H1>
+    
+
+   <!--Primera noticia MARCO REUS-->
+   
+
+
+    <h2 class="Noticia">MARCO REUS' HAT-TRICKS</h2>   
+            
+
+    <h3 class="hat-trick">
+      
+       In his last eleven matches—IN A ROW!—Marco Reus of Borussia Dortmund (BVB) has scored a hat-trick in each of those games.
+             
+    </h3>
+
+
+    
+    
+
+    <!--VIDEO CON REUS-->
+
+    <div class="media-hover">
+        <img src="img/trainer.jpeg" width="700" alt="Reus entrenando (prepartido)" class="hover-img">
+        <video class="hover-video" width="700" muted autoplay loop>
+        <source src="mp4/goolReuuus.mp4" type="video/mp4">
+
+        </video>
+    </div>
+    <img src="img/reus.png" width="773" alt="Marco Reus">
+
+
+    
+    
+    <!-- Función del balón -->
+    <img src="img/balon.gif" width="270" class="balon" alt="pelota" onclick="botar(this)">
+
+    <div class="FuncionPelota"></div>
+
+    
+    <script>
+        function botar(elemento){
+            elemento.classList.add("saltar");
+
+            setTimeout(() => {
+                elemento.classList.remove("saltar");
+
+            },1200);
+        }
+    </script>
+
+    
+    <!--Segunda noticia JUDY-->
+
+    <h2 class="Judy"> 
+       64 Years of There's Always Me / Judy - Elvis Presley
+    </h2>
+    
+    
+    <h3 class="SeCumplen">  
+    It's been 64 years since the release of Elvis Presley's "There's Always Me / Judy"
+
+    Elvis Presley recorded his version on March 13, 1961, at RCA Studios in Nashville.
+
+    This recording was originally included on the album *Something for Everybody*, released in June 1961.
+        
+    </h3>
+   
+
+
+    <!--VIDEO CON E&J(Elvis y Judy)-->
+
+    <img src="img/elvis1.jpeg" alt="There's always me">
+
+     <div class="media-hover">
+        <img src="img/two.jpg" width="400" alt="Judy y Elvis investigando sobre una canción robada" class="hover-img">
+        <video class="hover-video" width="400" muted autoplay loop>
+        <source src="mp4/E&J.mp4" type="video/mp4">
+
+        </video>
+    </div>  
+
+
+
+    <!--VINILO EFECTO-->
+    <video id="vinilo-video" width="400" class="mp4-derecha" muted loop></video>
+    <source src="mp4/vinilo.mp4" type="video/mp4"> 
+   
+
+    <!--VINILO SONIDO CON IMAGEN DE ELVIS-->
+    <audio id="vinilo-sonido" src="mp3/Judy-mp3.mp3" preload="auto"></audio>
+
+
+    <!--si se presenta esta pagina web = CAMBIAR IMAGEN ELVIS POR LA DE FEAT Y CAMBIAR LA CANCIÓN-->
+<script>
+  const elvisImg = document.querySelector("img[alt=\"There's always me\"]");        
+  const elvisFoto = document.querySelector('img[src="img/elvis1.jpeg"]');    
+  const viniloVideo = document.getElementById("vinilo-video");
+  const viniloSonido = document.getElementById("vinilo-sonido");
+
+
+  // EFECTO DE VIDEO CON EL VINILO
+  elvisImg.addEventListener("click", () => {
+    viniloVideo.play();
+  });
+
+  elvisImg.addEventListener("contextmenu", () => {
+    viniloVideo.pause();
+  });
+
+  // AUTORIZAR SONIDO DESDE EL PRIMER CLIC EN LA PÁGINA
+  document.addEventListener("click", () => {
+    viniloSonido.play().then(() => {
+      viniloSonido.pause();
+      viniloSonido.currentTime = 0;
+    });
+  }, { once: true });
+
+  // EFECTO DE CANCIÓN "JUDY" CON IMAGEN "elvis"
+  elvisFoto.addEventListener("click", () => {
+    viniloSonido.currentTime = 0;
+    viniloSonido.play().catch(err => {
+      
+    });
+  });
+
+
+  elvisFoto.addEventListener("contextmenu", (event) => {
+  event.preventDefault(); // Evita que aparezca el menú de opciones
+  viniloSonido.pause();
+  viniloVideo.pause();
+  });
+
+</script>        
+  
+
+    
+                                  <!-- FRASE CON SUS IMAGENES EN EL LISTADO -->
+                                                          
+    
+
+    <h1 class="FraseElvis">“I really didn’t know what all the yelling was about. I didn’t realize.</h1>
+
+    <h1 class="SegundaFrase">my body was moving. </h1>
+  
+    <h1 class="TerceraFrase"> It’s a natural thing to me.</h1>
+
+    <div class="spotify-links-container">
+        <button onclick="toggleSpotifyLinks()" class="boton-desplegable">Songs List</button>
+
+
+        <div id="spotifyLinks" class="lista-oculta">
+            <ul class="Spotify-List">
+
+                 <li>
+                    <a href="https://open.spotify.com/intl-es/track/7GLJJYe0iBUsJYntdvkpLS" class="Suspicious" target="_blank" rel="noopener">
+                    <img src="img/BACK.jpg" class="SuspiciousMi" alt="" width="220">
+                </a>
+                </li>               
+            </ul>
+            
+            <ul>
+            
+                <li>
+                    <a href="https://open.spotify.com/intl-es/track/1H5IfYyIIAlgDX8zguUzns" class="Suspicious" target="_blank" rel="noopener">
+                    <img src="img/SuspiciousMinds.jpg" class="SuspiciousMi" alt="" width="220">
+                </a>
+                
+                </li>
+               
+            </ul>
+           
+            <ul>
+
+            <li>
+                    <a href="https://open.spotify.com/intl-es/track/7zMUCLm1TN9o9JlLISztxO" class="SuspiciousDerecha" target="_blank" rel="noopener">
+                    <img src="img/BurningLove.jpg" class="Suspicious" alt="" width="200">
+                </a>
+                
+            </li>
+               
+            </ul>
+
+            <br>
+            <ul>
+                <li>
+                    <a href="https://open.spotify.com/intl-es/track/44AyOl4qVkzS48vBsbNXaC" class="CantHelp" target="_blank" rel="noopener">
+                    <img src="img/CantHelpFallingLove.jpg" class="SuspiciousMi" width="200" alt="">                       
+                    </a>                 
+                </li>
+
+            </ul>
+           
+    </div>
+</div>
+
+
+
+    <script>
+
+        function toggleSpotifyLinks()
+        {
+            const panel = document.getElementById("spotifyLinks");
+            if (panel.style.display === "none" || panel.style.display === "") 
+            {
+                 panel.style.display = "block";
+            } 
+            else 
+            {
+                  panel.style.display = "none";
+            }
+       }
+
+    </script>
+
+    
+
+
+    <!-- /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+
+
+
+
+
+    <!--Tercera notice-->
+
+    <div style="margin-top: 350px;">
+     <h2 class="NYC">
+       NYC'S SHOES
+     </h2>
+
+    <h3 class="textNYC">
+      NYC is the sneaker and urban footwear brand that combines style, comfort, and trend at an accessible price.
+
+    Inspired by the energy of the streets of New York, its current designs—with platforms, chunky soles, bold colors, and versatile basics—offer everyone the opportunity to express their own style without sacrificing comfort or affordability.
+
+    </h3>
+
+</div>
+
+    <img src="img/NYC.png"  alt= "NYC">
+    <img src="img/NYC2.jpg"  width= "350" alt ="NYC">
+
+    <img src="mp4/NYCSIN.gif"  width= "350" alt="animacion"> 
+
+
+    <!--Listado de imagenes NYC-->
+
+    <div class="ListadoDeNYC">
+    <button onclick="toggleLista()" class="boton-desplegable">Contenido NYC</button>
+    
+    <div id="listaImagenes" class="lista-oculta" >
+
+  
+
+        <a href="https://www.merkal.com/zapatilla-puntera-lona-nyc-209301?code=P_5637146927_1000&Variationid=V_5637146929_1000&utm_medium=_CPC_&utm_campaign=AO_ECOM_MERKAL_ALL_GENERAL_ALL_ALL_LOW_PMAX_GOOGLE_CPC_PMAX_MUJER&gad_source=1&gad_campaignid=19600694767&gbraid=0AAAAADhc3EAaBaJcg57vyVHycDZ0vQ4FP&gclid=Cj0KCQiAxonKBhC1ARIsAIHq_lvv-ki2mxIisEoBbuLENjiTb_qrb7qEzCLsNDkFIcBZKUHH-B7defIaAi7qEALw_wcB" target="_blank">
+            <img src="img/ejemplo1.jpg" width="300" alt="1ºNYC">
+       
+
+        <img src="img/ejemplo2.jpg" width="300" alt="2ºNYC">
+         
+        <!--Creamos otro "div" dentro del anterior(que es el que nos hace la función del boton). De esta manera, las imagenes que ponemos dentro del segundo div harán caso a la función del botón-->
+     
+        <div id="listaImagenes2" class="ListadoDeNYC" >
+            
+        <img src="img/ejemplo3.jpg" width="300" alt="3ºNYC">   
+        <img src="img/ejemplo4.jpg" width="300" alt="4ºNYC">
+        </a>
+      </div>
+        
+    </div> 
+</div>
+
+
+
+
+<script>
+
+    function toggleLista() 
+    {
+        const listado = document.getElementById("listaImagenes");
+        if (listado.style.display === "none" || listado.style.display === "")
+        {
+            listado.style.display = "block";
+        } 
+        else 
+        {
+            listado.style.display = "none";
+        }
+    }
+
+</script>
+
+
+
+</body>
+
+</html>
+
+
